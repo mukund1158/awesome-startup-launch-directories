@@ -1,6 +1,6 @@
 ## What changed
 
-<!-- Added / corrected / marked skipped -->
+<!-- Added / corrected / removed. Only launch directories are accepted, and the list is a top 25 by DR. -->
 
 ## Checklist
 

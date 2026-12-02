@@ -2,7 +2,7 @@
 
 > A maintained, **DR-ranked** list of startup and product launch directories - where to submit your startup, what each listing costs, and what the backlink is actually worth.
 
-Most "300+ places to launch your startup" lists are link dumps. Half the sites are dead, none of them tell you what a listing costs, and none tell you whether the backlink is worth anything. This one is small on purpose: every entry has been checked, priced, and ranked by **Ahrefs Domain Rating (DR)** - and the ones that weren't worth it are listed too, with the reason.
+Most "300+ places to launch your startup" lists are link dumps. Half the sites are dead, none of them tell you what a listing costs, and none tell you whether the backlink is worth anything. This one is small on purpose: every entry has been checked, priced, and ranked by **Ahrefs Domain Rating (DR)**, and only the **top 25** make the cut.
 
 <!-- BEGIN:STATS -->
 - **25** directories listed (**4** free, **21** paid)
@@ -128,8 +128,8 @@ jq -r '[.directories[] | select(.status == "active" and .dr >= 70 and .priceUsd 
 | `url` | Homepage (`null` if unverified) |
 | `priceUsd` | Cost of a standard listing, USD. `0` = free |
 | `dr` | Ahrefs Domain Rating at the time of the snapshot, `null` if unmeasured |
-| `status` | `active` (recommended) or `skipped` (evaluated and rejected) |
-| `notes` | Caveats, free-tier details, or the reason for skipping |
+| `status` | `active` |
+| `notes` | Caveats and free-tier details |
 
 The README tables are generated from that file:
 
@@ -141,6 +141,8 @@ node scripts/generate.mjs --check  # CI: fail if the README is stale
 ## Contributing
 
 Corrections are as welcome as additions - a wrong price or a dead link is worse than a missing entry. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**Only launch directories are accepted.** Apps, AI tools, games and other products are not directories, and requests to add them are closed without review. The list is kept to the **top 25** by Domain Rating, so a new directory only gets in if it outranks the current number 25.
 
 **Please don't** open a PR that adds your own directory unless it's genuinely live, has real traffic, and you disclose the affiliation in the PR description. Self-submissions that meet that bar are fine; drive-by link farming gets closed.
 

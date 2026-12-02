@@ -3,6 +3,12 @@ description: Suggest a launch directory to add to the list
 title: "[Add] "
 labels: ["directory"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Only launch directories are accepted**: sites where founders submit their startup and get a listing page with a link back. Apps, AI tools, games and other products are not directories and will be closed without review.
+
+        The list is a top 25 ranked by Ahrefs Domain Rating, so a new directory only gets in if it outranks the current number 25.
   - type: input
     id: name
     attributes:

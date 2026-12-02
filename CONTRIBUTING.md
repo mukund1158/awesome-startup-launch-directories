@@ -29,20 +29,25 @@ CI runs `node scripts/generate.mjs --check` and fails if the README wasn't regen
 | `url` | yes | Homepage, `https`, trailing slash if that's canonical. Use `null` only if genuinely unverifiable |
 | `priceUsd` | yes | Number, USD, standard/cheapest paid listing. `0` for free. No currency symbol |
 | `dr` | yes | Integer Ahrefs Domain Rating, or `null` if you couldn't measure it. **Don't guess** |
-| `status` | yes | `active` or `skipped` |
-| `notes` | no | Short. Free-tier details, queue length, or the reason for skipping |
+| `status` | yes | `active` |
+| `notes` | no | Short. Free-tier details, queue length, link policy |
 
 ## Bar for inclusion
 
-A directory gets in if it is live, actually lists products, and a submission results in a real page with a real link. It gets `status: "skipped"` (rather than deletion) if it was evaluated and rejected - the reason is the useful part.
+**Only launch directories are accepted:** sites where founders submit their startup or product and get a listing page with a link back. Apps, AI tools, games and other products are not directories, and requests to add them are closed without review.
 
-Reasons to reject:
+This list is a **top 25**, not a catalogue. A directory gets in if it is live, actually lists products, a submission results in a real page with a real link, and its Domain Rating is high enough to rank in the top 25. When a new directory makes the cut, the lowest one drops out.
+
+Directories that don't make it are not listed as rejected. The submission is closed with a short note, and you're welcome to submit again once the site has grown.
+
+Common reasons a submission is closed:
 
 - Dead, parked, or hasn't published a new listing in months
 - Listings are `nofollow` **and** the site sends no meaningful referral traffic
 - Ad-saturated pages where the listing is buried
 - Pay-to-list with no editorial review and an obviously spun link profile
-- Won't accept general submissions (note it, don't pretend it's open)
+- Won't accept general submissions
+- Domain Rating too low for the current top 25
 
 ## Prices and DR
 
