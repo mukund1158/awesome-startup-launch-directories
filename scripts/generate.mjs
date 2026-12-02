@@ -63,7 +63,6 @@ const linkPolicy = (d) => {
 const byDr = (a, b) => (b.dr ?? -1) - (a.dr ?? -1);
 
 const active = directories.filter((d) => d.status === 'active').sort(byDr);
-const skipped = directories.filter((d) => d.status === 'skipped').sort(byDr);
 
 const row = (d, i) =>
   `| ${i + 1} | ${link(d)} | ${d.dr ?? '-'} | ${price(d)} | ${value(d)} | ${linkPolicy(d)} | ${d.notes ?? ''} |`;
@@ -72,12 +71,6 @@ const activeTable = [
   '| # | Directory | DR | Price | DR / $ | Links | Notes |',
   '|---|-----------|---:|------:|-------:|-------|-------|',
   ...active.map(row),
-].join('\n');
-
-const skippedTable = [
-  '| Directory | DR | Price | Why it was skipped |',
-  '|-----------|---:|------:|--------------------|',
-  ...skipped.map((d) => `| ${link(d)} | ${d.dr ?? '-'} | ${price(d)} | ${d.notes ?? ''} |`),
 ].join('\n');
 
 const paid = active.filter((d) => d.priceUsd > 0);
@@ -131,7 +124,6 @@ const original = readFileSync(readmePath, 'utf8');
 let out = original;
 out = fill(out, 'STATS', stats);
 out = fill(out, 'TABLE', activeTable);
-out = fill(out, 'SKIPPED', skippedTable);
 
 if (process.argv.includes('--check')) {
   const trackerStale = readFileSync(trackerPath, 'utf8') !== trackerCsv;
@@ -143,5 +135,5 @@ if (process.argv.includes('--check')) {
 } else {
   writeFileSync(readmePath, out);
   writeFileSync(trackerPath, trackerCsv);
-  console.log(`README.md + templates/tracker.csv updated - ${active.length} active, ${skipped.length} skipped.`);
+  console.log(`README.md + templates/tracker.csv updated - ${active.length} active.`);
 }

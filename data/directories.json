@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "meta": {
-    "lastUpdated": "2026-10-13",
+    "lastUpdated": "2026-12-02",
     "drSource": "Ahrefs Domain Rating via the free domain-rating-free API (point-in-time snapshot)",
     "currency": "USD",
     "linkPolicyCheckedOn": "2026-09-06"
@@ -15,6 +15,17 @@
       "status": "active"
     },
     {
+      "name": "PeerPush",
+      "url": "https://peerpush.com/",
+      "priceUsd": 39,
+      "dr": 79,
+      "status": "active",
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://peerpush.com/p/dawnpulse",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "0/8"
+    },
+    {
       "name": "StackShare",
       "url": "https://stackshare.io/",
       "priceUsd": 0,
@@ -23,16 +34,35 @@
       "notes": "Free listing. Dev-tool / tech-stack focused."
     },
     {
+      "name": "NickLaunches",
+      "url": "https://nicklaunches.com/",
+      "priceUsd": 19,
+      "dr": 77,
+      "status": "active",
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://nicklaunches.com/products/markdown-reader/",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "0/8"
+    },
+    {
       "name": "Uneed",
       "url": "https://www.uneed.best/",
       "priceUsd": 14.99,
-      "dr": 76,
+      "dr": 77,
       "status": "active",
       "notes": "Free queue available; paid slot skips the wait.",
       "linkPolicy": "dofollow",
       "linkPolicyEvidence": "https://www.uneed.best/tool/flowly",
       "linkPolicyCheckedOn": "2026-09-06",
       "linkPolicySample": "0/8"
+    },
+    {
+      "name": "SmolLaunch",
+      "url": "https://smollaunch.com/",
+      "priceUsd": 0,
+      "dr": 77,
+      "status": "active",
+      "notes": "Weekly launches. Free: 50 spots a week (vote on 5 other launches) plus 50 more with their badge. Paid Premium skips the queue."
     },
     {
       "name": "ToolFame",
@@ -46,6 +76,30 @@
       "linkPolicySample": "1/8"
     },
     {
+      "name": "Startupbase",
+      "url": "https://startupbase.io/",
+      "priceUsd": 15,
+      "dr": 76,
+      "status": "active",
+      "linkPolicy": "mixed",
+      "linkPolicyEvidence": "https://startupbase.io/products/puremoney-lol",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "6/8",
+      "notes": "Price is the pay-what-you-want Outrank board (from $15, permanent dofollow). Standard Premium launch is $39."
+    },
+    {
+      "name": "TinyShelf",
+      "url": "https://www.tinyshelf.co/",
+      "priceUsd": 19,
+      "dr": 75,
+      "status": "active",
+      "linkPolicy": "mixed",
+      "linkPolicyEvidence": "https://www.tinyshelf.co/tools/my2kbuilder",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "5/8",
+      "notes": "Price unverified: the paid upgrade is only shown after sign-in."
+    },
+    {
       "name": "LaunchIgniter",
       "url": "https://launchigniter.com/",
       "priceUsd": 12,
@@ -57,45 +111,41 @@
       "linkPolicySample": "0/3"
     },
     {
-      "name": "PeerPush",
-      "url": "https://peerpush.com/",
-      "priceUsd": 39,
-      "dr": 77,
-      "status": "active",
-      "linkPolicy": "dofollow",
-      "linkPolicyEvidence": "https://peerpush.com/p/dawnpulse",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "0/8"
-    },
-    {
-      "name": "NickLaunches",
-      "url": "https://nicklaunches.com/",
-      "priceUsd": 19,
-      "dr": 76,
-      "status": "active",
-      "linkPolicy": "dofollow",
-      "linkPolicyEvidence": "https://nicklaunches.com/products/markdown-reader/",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "0/8"
-    },
-    {
-      "name": "Startupbase",
-      "url": "https://startupbase.io/",
-      "priceUsd": 15,
-      "dr": 74,
-      "status": "active",
-      "linkPolicy": "mixed",
-      "linkPolicyEvidence": "https://startupbase.io/products/puremoney-lol",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "6/8",
-      "notes": "Price is the pay-what-you-want Outrank board (from $15, permanent dofollow). Standard Premium launch is $39."
-    },
-    {
       "name": "TinyLaunch",
       "url": "https://www.tinylaunch.com/",
       "priceUsd": 39,
-      "dr": 74,
+      "dr": 75,
       "status": "active"
+    },
+    {
+      "name": "Aura++",
+      "url": "https://auraplusplus.com/",
+      "priceUsd": 29,
+      "dr": 74,
+      "status": "active",
+      "notes": "Free daily launch (dofollow only if top 3 or with their badge). $29 Premium guarantees a dofollow link."
+    },
+    {
+      "name": "Startup Fast",
+      "url": "https://www.startupfa.st/",
+      "priceUsd": 19,
+      "dr": 74,
+      "status": "active",
+      "linkPolicy": "mixed",
+      "linkPolicyEvidence": "https://www.startupfa.st/projects/aidorable",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "2/8"
+    },
+    {
+      "name": "Launch Llama",
+      "url": "https://tools.launchllama.co/",
+      "priceUsd": 39,
+      "dr": 74,
+      "status": "active",
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://tools.launchllama.co/products/clawteams",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "0/8"
     },
     {
       "name": "Open-Launch",
@@ -110,44 +160,48 @@
       "linkPolicySample": "6/8"
     },
     {
-      "name": "Startup Fast",
-      "url": "https://www.startupfa.st/",
-      "priceUsd": 19,
-      "dr": 73,
-      "status": "active",
-      "linkPolicy": "mixed",
-      "linkPolicyEvidence": "https://www.startupfa.st/projects/aidorable",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "2/8"
-    },
-    {
-      "name": "TinyShelf",
-      "url": "https://www.tinyshelf.co/",
-      "priceUsd": 19,
-      "dr": 74,
-      "status": "active",
-      "linkPolicy": "mixed",
-      "linkPolicyEvidence": "https://www.tinyshelf.co/tools/my2kbuilder",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "5/8",
-      "notes": "Price unverified: the paid upgrade is only shown after sign-in."
-    },
-    {
       "name": "Tiny Startups",
       "url": "https://www.tinystartups.com/",
       "priceUsd": 91.32,
-      "dr": 72,
+      "dr": 71,
       "status": "active",
       "notes": "Charged in GBP: £69 (USD at the ECB rate of 2026-10-12). Free submissions currently paused."
     },
     {
-      "name": "Launch Llama",
-      "url": "https://tools.launchllama.co/",
-      "priceUsd": 39,
-      "dr": 74,
+      "name": "SaaSCity",
+      "url": "https://saascity.io/",
+      "priceUsd": 0,
+      "dr": 71,
+      "status": "active",
+      "notes": "Free listing with manual review; each listing is a building on an isometric city map. Paid tiers optional."
+    },
+    {
+      "name": "IndieHunt",
+      "url": "https://indiehunt.io",
+      "priceUsd": 19,
+      "dr": 67,
+      "status": "active",
+      "linkPolicy": "mixed",
+      "linkPolicyEvidence": "https://indiehunt.io/project/magicshot",
+      "linkPolicyCheckedOn": "2026-09-06",
+      "linkPolicySample": "2/8"
+    },
+    {
+      "name": "EarlyHunt",
+      "url": "https://earlyhunt.com/",
+      "priceUsd": 29,
+      "dr": 67,
+      "status": "active",
+      "notes": "Weekly launches. Free launch is nofollow unless top 3. $29 Premium guarantees a dofollow link."
+    },
+    {
+      "name": "StartupTrusted",
+      "url": "https://startuptrusted.com/",
+      "priceUsd": 11,
+      "dr": 65,
       "status": "active",
       "linkPolicy": "dofollow",
-      "linkPolicyEvidence": "https://tools.launchllama.co/products/clawteams",
+      "linkPolicyEvidence": "https://startuptrusted.com/startup/orelon",
       "linkPolicyCheckedOn": "2026-09-06",
       "linkPolicySample": "0/8"
     },
@@ -155,7 +209,7 @@
       "name": "MicroLaunch",
       "url": "https://microlaunch.net/",
       "priceUsd": 49,
-      "dr": 64,
+      "dr": 65,
       "status": "active",
       "linkPolicy": "dofollow",
       "linkPolicyEvidence": "https://microlaunch.net/p/citegraph",
@@ -164,21 +218,10 @@
       "notes": "Regular price. Often discounted: $39 with a 20% promo in Oct 2026."
     },
     {
-      "name": "IndieHunt",
-      "url": "https://indiehunt.io",
-      "priceUsd": 19,
-      "dr": 65,
-      "status": "active",
-      "linkPolicy": "mixed",
-      "linkPolicyEvidence": "https://indiehunt.io/project/magicshot",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "2/8"
-    },
-    {
       "name": "LaunchVault",
       "url": "https://www.launchvault.dev/",
       "priceUsd": 9.99,
-      "dr": 60,
+      "dr": 65,
       "status": "active",
       "linkPolicy": "mixed",
       "linkPolicyEvidence": "https://www.launchvault.dev/projects/submit",
@@ -186,29 +229,10 @@
       "linkPolicySample": "6/8"
     },
     {
-      "name": "StartupTrusted",
-      "url": "https://startuptrusted.com/",
-      "priceUsd": 11,
-      "dr": 60,
-      "status": "active",
-      "linkPolicy": "dofollow",
-      "linkPolicyEvidence": "https://startuptrusted.com/startup/orelon",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "0/8"
-    },
-    {
-      "name": "Ramen.tools",
-      "url": "https://ramen.tools/",
-      "priceUsd": 0,
-      "dr": 47,
-      "status": "active",
-      "notes": "Free listing."
-    },
-    {
       "name": "NoonLaunch",
       "url": "https://noonlaunch.com/",
       "priceUsd": 11,
-      "dr": 56,
+      "dr": 59,
       "status": "active",
       "notes": "Maintainer's own product - see disclosure. Ranked by DR like everything else.",
       "linkPolicy": "dofollow",
@@ -220,7 +244,7 @@
       "name": "DevHub",
       "url": "https://devhub.best",
       "priceUsd": 9.9,
-      "dr": 51,
+      "dr": 56,
       "status": "active",
       "linkPolicy": "nofollow",
       "linkPolicyEvidence": "https://devhub.best/projects/taxicloud#comments",
@@ -228,55 +252,12 @@
       "linkPolicySample": "7/7"
     },
     {
-      "name": "Shipyard HQ",
-      "url": "https://shipyardhq.dev/",
-      "priceUsd": 9.99,
-      "dr": 36,
-      "status": "active"
-    },
-    {
-      "name": "Resource.fyi",
-      "url": "https://resource.fyi",
-      "priceUsd": 5,
-      "dr": 32,
+      "name": "Ramen.tools",
+      "url": "https://ramen.tools/",
+      "priceUsd": 0,
+      "dr": 46,
       "status": "active",
-      "linkPolicy": "nofollow",
-      "linkPolicyEvidence": "https://resource.fyi/products/ezier-ai",
-      "linkPolicyCheckedOn": "2026-09-06",
-      "linkPolicySample": "8/8",
-      "notes": "Express tier. Premium is $49. Free slots must be booked 7+ days ahead."
-    },
-    {
-      "name": "Outbid",
-      "url": null,
-      "priceUsd": 10,
-      "dr": 71,
-      "status": "skipped",
-      "notes": "Far more outgoing than incoming links - weak link equity for the price."
-    },
-    {
-      "name": "Index by Dodo Payments",
-      "url": "https://index.dodopayments.com/",
-      "priceUsd": 0,
-      "dr": 81,
-      "status": "skipped",
-      "notes": "Curated - not accepting general submissions."
-    },
-    {
-      "name": "PromoteProject",
-      "url": "https://www.promoteproject.com/",
-      "priceUsd": 0,
-      "dr": 50,
-      "status": "skipped",
-      "notes": "Ad-heavy pages; poor placement quality. Still accepting submissions; paid homepage features $0.99 to $5.99."
-    },
-    {
-      "name": "SaaSCity",
-      "url": "https://saascity.io/",
-      "priceUsd": 0,
-      "dr": null,
-      "status": "active",
-      "notes": "Free listing with manual review; each listing is a building on an isometric city map. Paid tiers optional."
+      "notes": "Free listing."
     }
   ]
 }
