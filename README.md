@@ -5,9 +5,9 @@
 Most "300+ places to launch your startup" lists are link dumps. Half the sites are dead, none of them tell you what a listing costs, and none tell you whether the backlink is worth anything. This one is small on purpose: every entry has been checked, priced, and ranked by **Ahrefs Domain Rating (DR)**, and only the **top 25** make the cut.
 
 <!-- BEGIN:STATS -->
-- **25** directories listed (**4** free, **21** paid)
+- **25** directories listed (**1** free, **24** paid); **21** of them have a free way to get listed
 - **17** of them are **DR 70+**
-- Submitting to every paid listing here costs **$531.10** total
+- Submitting to every paid listing here costs **$673.86** total
 - Cheapest **paid** DR 70+ placement: [LaunchIgniter](https://launchigniter.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) at **$12** (DR 75)
 - Outbound link policy measured on **16** of them: **8 dofollow**, **1 nofollow**, **7 mixed**
 - DR figures last refreshed **2026-12-02**; link policy **2026-09-06**
@@ -24,13 +24,13 @@ Sorted by DR, highest first. **DR / $** is a rough cost-efficiency score (domain
 | # | Directory | DR | Price | DR / $ | Links | Notes |
 |---|-----------|---:|------:|-------:|-------|-------|
 | 1 | [Findly Tools](https://findly.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 82 | $29 | 2.8 | - |  |
-| 2 | [PeerPush](https://peerpush.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 79 | $39 | 2.0 | dofollow |  |
+| 2 | [PeerPush](https://peerpush.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 79 | $45 | 1.8 | dofollow |  |
 | 3 | [StackShare](https://stackshare.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 78 | Free | ∞ | - | Free listing. Dev-tool / tech-stack focused. |
 | 4 | [NickLaunches](https://nicklaunches.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 77 | $19 | 4.1 | dofollow |  |
-| 5 | [Uneed](https://www.uneed.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 77 | $14.99 | 5.1 | dofollow | Free queue available; paid slot skips the wait. |
-| 6 | [SmolLaunch](https://smollaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 77 | Free | ∞ | - | Weekly launches. Free: 50 spots a week (vote on 5 other launches) plus 50 more with their badge. Paid Premium skips the queue. |
-| 7 | [ToolFame](https://toolfame.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 76 | $14.90 | 5.1 | mixed (1/8) |  |
-| 8 | [Startupbase](https://startupbase.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 76 | $15 | 5.1 | mixed (6/8) | Price is the pay-what-you-want Outrank board (from $15, permanent dofollow). Standard Premium launch is $39. |
+| 5 | [Uneed](https://www.uneed.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 77 | $19.99 | 3.9 | dofollow | Free queue (launch date 50+ days out). $19.99 Fast-track gets a slot in about 14 days. |
+| 6 | [SmolLaunch](https://smollaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 77 | $19 | 4.1 | - | Weekly launches. Free option needs their badge and votes on 5 other launches (50 slots a week). $19 Premium skips the queue. |
+| 7 | [ToolFame](https://toolfame.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 76 | $19.90 | 3.8 | mixed (1/8) |  |
+| 8 | [Startupbase](https://startupbase.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 76 | $39 | 1.9 | mixed (6/8) | Standard Premium launch. $25 Black Friday deal for the first 100 launches until Dec 5. Pay-what-you-want Outrank board from $29. |
 | 9 | [TinyShelf](https://www.tinyshelf.co/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 75 | $19 | 3.9 | mixed (5/8) | Price unverified: the paid upgrade is only shown after sign-in. |
 | 10 | [LaunchIgniter](https://launchigniter.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 75 | $12 | 6.3 | dofollow |  |
 | 11 | [TinyLaunch](https://www.tinylaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 75 | $39 | 1.9 | - |  |
@@ -38,16 +38,16 @@ Sorted by DR, highest first. **DR / $** is a rough cost-efficiency score (domain
 | 13 | [Startup Fast](https://www.startupfa.st/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 74 | $19 | 3.9 | mixed (2/8) |  |
 | 14 | [Launch Llama](https://tools.launchllama.co/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 74 | $39 | 1.9 | dofollow |  |
 | 15 | [Open-Launch](https://open-launch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 71 | $12 | 5.9 | mixed (6/8) | Open source launch platform. Free slots booked into 2027. |
-| 16 | [Tiny Startups](https://www.tinystartups.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 71 | $91.32 | 0.8 | - | Charged in GBP: £69 (USD at the ECB rate of 2026-10-12). Free submissions currently paused. |
-| 17 | [SaaSCity](https://saascity.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 71 | Free | ∞ | - | Free listing with manual review; each listing is a building on an isometric city map. Paid tiers optional. |
-| 18 | [IndieHunt](https://indiehunt.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 67 | $19 | 3.5 | mixed (2/8) |  |
+| 16 | [Tiny Startups](https://www.tinystartups.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 71 | $90.09 | 0.8 | - | Charged in GBP: £69 (USD at the ECB rate of 2026-12-01). Free submissions currently paused. |
+| 17 | [SaaSCity](https://saascity.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 71 | $19.99 | 3.6 | - | Free Editorial Pool is currently full. $19.99 Basic is listed within 24 hours, refunded if not approved. |
+| 18 | [IndieHunt](https://indiehunt.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 67 | $29 | 2.3 | mixed (2/8) |  |
 | 19 | [EarlyHunt](https://earlyhunt.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 67 | $29 | 2.3 | - | Weekly launches. Free launch is nofollow unless top 3. $29 Premium guarantees a dofollow link. |
 | 20 | [StartupTrusted](https://startuptrusted.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 65 | $11 | 5.9 | dofollow |  |
-| 21 | [MicroLaunch](https://microlaunch.net/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 65 | $49 | 1.3 | dofollow | Regular price. Often discounted: $39 with a 20% promo in Oct 2026. |
-| 22 | [LaunchVault](https://www.launchvault.dev/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 65 | $9.99 | 6.5 | mixed (6/8) |  |
-| 23 | [NoonLaunch](https://noonlaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 59 | $11 | 5.4 | dofollow | Maintainer's own product - see disclosure. Ranked by DR like everything else. |
+| 21 | [MicroLaunch](https://microlaunch.net/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 65 | $49 | 1.3 | dofollow | Regular price. $39 with code LAUNCH20 (20% off) in Dec 2026. |
+| 22 | [LaunchVault](https://www.launchvault.dev/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 65 | $9.99 | 6.5 | mixed (6/8) | Shown as discounted from $19.99, no end date given. |
+| 23 | [NoonLaunch](https://noonlaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 59 | $19 | 3.1 | dofollow | Maintainer's own product - see disclosure. Ranked by DR like everything else. |
 | 24 | [DevHub](https://devhub.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 56 | $9.90 | 5.7 | nofollow |  |
-| 25 | [Ramen.tools](https://ramen.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 46 | Free | ∞ | - | Free listing. |
+| 25 | [Ramen.tools](https://ramen.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) | 46 | $47 | 1.0 | - | Free profile available. Dofollow links need the Golden Ramen upgrade: $47, early-bird $27 for the first 100 users. |
 <!-- END:TABLE -->
 
 ---
@@ -109,6 +109,42 @@ A DR 74 directory does **not** pass DR 74 of value to you. What you get is one l
 
 Prices and DR change. Verify before you pay - see [`data/directories.json`](data/directories.json) for the last refresh date.
 
+## FAQ
+
+<!-- BEGIN:FAQ -->
+### What are the best startup launch directories in 2026?
+
+By Ahrefs Domain Rating, the top five right now are [Findly Tools](https://findly.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 82, $29), [PeerPush](https://peerpush.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 79, $45), [StackShare](https://stackshare.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 78, Free), [NickLaunches](https://nicklaunches.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77, $19), [Uneed](https://www.uneed.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77, $19.99). The full ranked list of 25 is in [the table above](#the-list). "Best" also depends on your budget and whether you want a dofollow link, so check the Price and Links columns too.
+
+### Which startup launch directories are free?
+
+21 of the 25 have a free way to get listed: [Findly Tools](https://findly.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 82), [PeerPush](https://peerpush.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 79), [StackShare](https://stackshare.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 78), [NickLaunches](https://nicklaunches.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77), [Uneed](https://www.uneed.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77), [SmolLaunch](https://smollaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77), [ToolFame](https://toolfame.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 76), [Startupbase](https://startupbase.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 76), [TinyShelf](https://www.tinyshelf.co/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 75), [LaunchIgniter](https://launchigniter.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 75), [TinyLaunch](https://www.tinylaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 75), [Aura++](https://auraplusplus.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 74), [Startup Fast](https://www.startupfa.st/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 74), [Launch Llama](https://tools.launchllama.co/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 74), [IndieHunt](https://indiehunt.io/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 67), [EarlyHunt](https://earlyhunt.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 67), [StartupTrusted](https://startuptrusted.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 65), [LaunchVault](https://www.launchvault.dev/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 65), [NoonLaunch](https://noonlaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 59), [DevHub](https://devhub.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 56), [Ramen.tools](https://ramen.tools/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 46). The free route usually means a queue, a badge on your site, or upvoting other launches, and the link is often nofollow unless you place top 3. The Price column shows what skipping that costs; the Notes column has the conditions.
+
+### Which launch directories give dofollow backlinks?
+
+These were measured as **dofollow** on their listing pages: [PeerPush](https://peerpush.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 79), [NickLaunches](https://nicklaunches.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77), [Uneed](https://www.uneed.best/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 77), [LaunchIgniter](https://launchigniter.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 75), [Launch Llama](https://tools.launchllama.co/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 74), [StartupTrusted](https://startuptrusted.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 65), [MicroLaunch](https://microlaunch.net/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 65), [NoonLaunch](https://noonlaunch.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) (DR 59). Another 7 are **mixed** (some listings dofollow, some not), and the rest haven't been measured yet. See [what the Links column means](#what-the-links-column-means).
+
+### What is the cheapest high-DR launch directory?
+
+The cheapest **paid** DR 70+ listing is [LaunchIgniter](https://launchigniter.com/?utm_source=awesome-startup-launch-directories&utm_medium=referral) at $12 (DR 75). Sort by the **DR / $** column to compare value across the whole list.
+
+### How much does it cost to submit to every directory here?
+
+Submitting to all 24 paid listings costs **$673.86** in total at current prices, plus the 1 free ones. You don't need all of them: the free ones plus a few DR 70+ dofollow listings cover most of the value.
+
+### How many directories should I submit my startup to?
+
+Start with the free ones, then add paid listings in order of DR and price until the budget runs out. Spread submissions over a few weeks rather than one day. See [how to use this list](#how-to-use-this-list).
+
+### How is this list ranked and how often is it updated?
+
+Strictly by Ahrefs Domain Rating, highest first, with no paid placements. The list is kept to the top 25. DR figures were last refreshed on **2026-12-02**.
+
+### Can I add my launch directory?
+
+Yes, if it is a live launch directory and its DR is high enough to make the top 25. See [CONTRIBUTING.md](CONTRIBUTING.md). Apps, tools and other products are not directories and are closed without review.
+<!-- END:FAQ -->
+
 ## Data
 
 [`data/directories.json`](data/directories.json) is the source of truth and is meant to be consumed programmatically:
@@ -129,6 +165,7 @@ jq -r '[.directories[] | select(.status == "active" and .dr >= 70 and .priceUsd 
 | `priceUsd` | Cost of a standard listing, USD. `0` = free |
 | `dr` | Ahrefs Domain Rating at the time of the snapshot, `null` if unmeasured |
 | `status` | `active` |
+| `freeOption` | `true` if there is also a free way to get listed next to the paid price |
 | `notes` | Caveats and free-tier details |
 
 The README tables are generated from that file:

@@ -85,7 +85,7 @@ const doFollow = measured.filter((d) => d.linkPolicy === 'dofollow');
 const noFollow = measured.filter((d) => d.linkPolicy === 'nofollow');
 
 const stats = [
-  `- **${active.length}** directories listed (**${free.length}** free, **${paid.length}** paid)`,
+  `- **${active.length}** directories listed (**${free.length}** free, **${paid.length}** paid); **${active.filter((d) => d.priceUsd === 0 || d.freeOption).length}** of them have a free way to get listed`,
   `- **${highDr.length}** of them are **DR 70+**`,
   `- Submitting to every paid listing here costs **$${totalCost.toFixed(2)}** total`,
   cheapestHighDr
@@ -96,6 +96,49 @@ const stats = [
   // Required by the Ahrefs Domain Rating License that the DR figures are published under.
   '- Domain Rating by [Ahrefs](https://ahrefs.com/)',
 ].filter(Boolean).join('\n');
+
+/**
+ * FAQ answers are generated from the same data as the table, so the names,
+ * counts and prices in them can never contradict the list above.
+ */
+const withFree = active.filter((d) => d.priceUsd === 0 || d.freeOption);
+const names = (list) => list.map((d) => `${link(d)} (DR ${d.dr ?? '-'})`).join(', ');
+const top5 = active.slice(0, 5);
+const faq = [
+  `### What are the best startup launch directories in ${meta.lastUpdated.slice(0, 4)}?`,
+  '',
+  `By Ahrefs Domain Rating, the top five right now are ${top5.map((d) => `${link(d)} (DR ${d.dr}, ${price(d)})`).join(', ')}. The full ranked list of ${active.length} is in [the table above](#the-list). "Best" also depends on your budget and whether you want a dofollow link, so check the Price and Links columns too.`,
+  '',
+  '### Which startup launch directories are free?',
+  '',
+  `${withFree.length} of the ${active.length} have a free way to get listed: ${names(withFree)}. The free route usually means a queue, a badge on your site, or upvoting other launches, and the link is often nofollow unless you place top 3. The Price column shows what skipping that costs; the Notes column has the conditions.`,
+  '',
+  '### Which launch directories give dofollow backlinks?',
+  '',
+  `These were measured as **dofollow** on their listing pages: ${names(doFollow)}. Another ${measured.length - doFollow.length - noFollow.length} are **mixed** (some listings dofollow, some not), and the rest haven't been measured yet. See [what the Links column means](#what-the-links-column-means).`,
+  '',
+  '### What is the cheapest high-DR launch directory?',
+  '',
+  cheapestHighDr
+    ? `The cheapest **paid** DR 70+ listing is ${link(cheapestHighDr)} at ${price(cheapestHighDr)} (DR ${cheapestHighDr.dr}). Sort by the **DR / $** column to compare value across the whole list.`
+    : 'Sort by the **DR / $** column to compare value across the whole list.',
+  '',
+  '### How much does it cost to submit to every directory here?',
+  '',
+  `Submitting to all ${paid.length} paid listings costs **$${totalCost.toFixed(2)}** in total at current prices, plus the ${free.length} free ones. You don't need all of them: the free ones plus a few DR 70+ dofollow listings cover most of the value.`,
+  '',
+  '### How many directories should I submit my startup to?',
+  '',
+  'Start with the free ones, then add paid listings in order of DR and price until the budget runs out. Spread submissions over a few weeks rather than one day. See [how to use this list](#how-to-use-this-list).',
+  '',
+  '### How is this list ranked and how often is it updated?',
+  '',
+  `Strictly by Ahrefs Domain Rating, highest first, with no paid placements. The list is kept to the top ${active.length}. DR figures were last refreshed on **${meta.lastUpdated}**.`,
+  '',
+  '### Can I add my launch directory?',
+  '',
+  'Yes, if it is a live launch directory and its DR is high enough to make the top 25. See [CONTRIBUTING.md](CONTRIBUTING.md). Apps, tools and other products are not directories and are closed without review.',
+].join('\n');
 
 /**
  * Replace the content between `<!-- BEGIN:x -->` and `<!-- END:x -->`.
@@ -124,6 +167,7 @@ const original = readFileSync(readmePath, 'utf8');
 let out = original;
 out = fill(out, 'STATS', stats);
 out = fill(out, 'TABLE', activeTable);
+out = fill(out, 'FAQ', faq);
 
 if (process.argv.includes('--check')) {
   const trackerStale = readFileSync(trackerPath, 'utf8') !== trackerCsv;

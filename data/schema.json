@@ -29,6 +29,7 @@
           "linkPolicySample": { "type": "string", "description": "Nofollowed CTAs over CTAs sampled, e.g. \"6/8\"." },
           "linkPolicyEvidence": { "type": "string", "description": "The listing page the verdict was derived from." },
           "linkPolicyCheckedOn": { "type": "string", "format": "date" },
+          "freeOption": { "type": "boolean", "description": "true if there is also a free way to get listed (queue, badge, votes) next to the paid price." },
           "notes": { "type": "string" }
         }
       }

@@ -30,6 +30,7 @@ CI runs `node scripts/generate.mjs --check` and fails if the README wasn't regen
 | `priceUsd` | yes | Number, USD, standard/cheapest paid listing. `0` for free. No currency symbol |
 | `dr` | yes | Integer Ahrefs Domain Rating, or `null` if you couldn't measure it. **Don't guess** |
 | `status` | yes | `active` |
+| `freeOption` | no | `true` if there is also a free way to get listed (queue, badge, votes) next to the paid price |
 | `notes` | no | Short. Free-tier details, queue length, link policy |
 
 ## Bar for inclusion
