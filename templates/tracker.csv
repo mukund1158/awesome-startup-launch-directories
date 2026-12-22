@@ -16,6 +16,7 @@ directory,url,price_usd,submitted_on,status,live_listing_url,approved_on,referra
 "Open-Launch","https://open-launch.com/",12,,,,,,
 "Tiny Startups","https://www.tinystartups.com/",90.09,,,,,,
 "SaaSCity","https://saascity.io/",19.99,,,,,,
+"Tool Index","https://toolindex.net/",29.99,,,,,,
 "IndieHunt","https://indiehunt.io",29,,,,,,
 "EarlyHunt","https://earlyhunt.com/",29,,,,,,
 "StartupTrusted","https://startuptrusted.com/",11,,,,,,
@@ -23,4 +24,3 @@ directory,url,price_usd,submitted_on,status,live_listing_url,approved_on,referra
 "LaunchVault","https://www.launchvault.dev/",9.99,,,,,,
 "NoonLaunch","https://noonlaunch.com/",19,,,,,,
 "DevHub","https://devhub.best",9.9,,,,,,
-"Ramen.tools","https://ramen.tools/",47,,,,,,

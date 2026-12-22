@@ -189,6 +189,18 @@
       "notes": "Free Editorial Pool is currently full. $19.99 Basic is listed within 24 hours, refunded if not approved."
     },
     {
+      "name": "Tool Index",
+      "url": "https://toolindex.net/",
+      "priceUsd": 29.99,
+      "dr": 71,
+      "status": "active",
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://toolindex.net/tools/variant-drift",
+      "linkPolicyCheckedOn": "2026-12-22",
+      "freeOption": true,
+      "notes": "Free listings need a link back and wait about four weeks. $29.99 Instant is reviewed within 24 hours."
+    },
+    {
       "name": "IndieHunt",
       "url": "https://indiehunt.io",
       "priceUsd": 29,
@@ -270,15 +282,6 @@
       "linkPolicyCheckedOn": "2026-09-06",
       "linkPolicySample": "7/7",
       "freeOption": true
-    },
-    {
-      "name": "Ramen.tools",
-      "url": "https://ramen.tools/",
-      "priceUsd": 47,
-      "dr": 46,
-      "status": "active",
-      "freeOption": true,
-      "notes": "Free profile available. Dofollow links need the Golden Ramen upgrade: $47, early-bird $27 for the first 100 users."
     }
   ]
 }
