@@ -279,6 +279,15 @@
       "status": "active",
       "freeOption": true,
       "notes": "Free profile available. Dofollow links need the Golden Ramen upgrade: $47, early-bird $27 for the first 100 users."
+    },
+    {
+      "name": "AI Webcatalog",
+      "url": "https://ai-webcatalog.space/ru/submit",
+      "priceUsd": 0,
+      "dr": 4,
+      "status": "active",
+      "freeOption": false,
+      "notes": "Free Russian-language AI tools directory with manual editorial review; optional badge grants expedited listing with a direct dofollow redirect."
     }
   ]
 }
