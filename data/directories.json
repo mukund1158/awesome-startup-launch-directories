@@ -279,6 +279,17 @@
       "status": "active",
       "freeOption": true,
       "notes": "Free profile available. Dofollow links need the Golden Ramen upgrade: $47, early-bird $27 for the first 100 users."
+    },
+    {
+      "name": "MCPMails Open Directory",
+      "url": "https://mcpmails.com/directory",
+      "priceUsd": 0,
+      "dr": null,
+      "status": "active",
+      "freeOption": true,
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://mcpmails.com/directory/mcpmails",
+      "notes": "Free open directory of 470+ MCP servers, Agent Skills, plugins, and HTTP x402 APIs; clean dofollow links upon free owner verification (badge or invisible meta tag)."
     }
   ]
 }
