@@ -178,7 +178,7 @@
       "priceUsd": 90.09,
       "dr": 71,
       "status": "active",
-      "notes": "Charged in GBP: £69 (USD at the ECB rate of 2026-12-01). Free submissions currently paused."
+      "notes": "Charged in GBP: \u00a369 (USD at the ECB rate of 2026-12-01). Free submissions currently paused."
     },
     {
       "name": "SaaSCity",
@@ -279,6 +279,18 @@
       "status": "active",
       "freeOption": true,
       "notes": "Free profile available. Dofollow links need the Golden Ramen upgrade: $47, early-bird $27 for the first 100 users."
+    },
+    {
+      "name": "RankInPublic",
+      "url": "https://rankinpublic.xyz/agents",
+      "priceUsd": 39,
+      "dr": 55,
+      "status": "active",
+      "linkPolicy": "dofollow",
+      "linkPolicyEvidence": "https://rankinpublic.xyz/llms.txt",
+      "linkPolicyCheckedOn": "2026-12-27",
+      "freeOption": true,
+      "notes": "Keyless public Agent API (POST https://rankinpublic.xyz/api/agent/submit, no login/API key). Free instant nofollow; free permanent DR 55 dofollow via homepage badge or public social mention; optional $39 one-time paid dofollow."
     }
   ]
 }
